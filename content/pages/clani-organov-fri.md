@@ -6,39 +6,46 @@ source: "https://svet.fri.uni-lj.si/o-nas/clani-organov-fri/"
 
 ### **Senat**
 
-- Matej Ahačič
-- Žiga Slatnar Štagar
 - Julijan Fekonja Cizej
+- Matej Ahačič
+- Nika Kokalj
 
 ### Upravni odbor
 
-- Miha Frangež
+- Nikolaj Novak
 
 ### **Komisija za študijske zadeve**
 
-- Alexandra Gorshkova
-- Nika Hočevar
+- Matic Babnik
+- Domenic Dvojmoč
 
 ### **Komisija za reševanje vlog študentov**
 
-- Ema Batagelj
+- Lara Gale
 
 ### Komisija za spremljanje kakovosti in samoevalvacijo
 
 - Matej Ahačič
-- Nives Hüll
-- Peter Bohanec (predstavnik študentov, ki ni v ŠS FRI)
+- Nika Hočevar
+- Nika Kokalj
 
 ### Kurikularna komisija
 
-- Miha Frangež
+- Nal Miklavčič
 
 ### Disciplinska komisija
 
 - Žiga Slatnar Štagar (član)
-- Julijan Fekonja Cizej (članica)
+- Julijan Fekonja Cizej (član)
 - Ema Batagelj (namestnica)
 - Žan Ambrožič (namestnik)
+
+Od 23. 3. 2027:
+
+- Julijan Fekonja Cizej (član)
+- Blaž Vrščaj (član)
+- Domenic Dvojmoč (namestnik)
+- Lara Gale (namestnica)
 
 ### Komisija za raziskovalno delo in doktorski študij
 
@@ -46,4 +53,4 @@ source: "https://svet.fri.uni-lj.si/o-nas/clani-organov-fri/"
 
 ### Komisija za odnose z javnostmi
 
-- Lara Nićetin
+- Nikolaj Novak
